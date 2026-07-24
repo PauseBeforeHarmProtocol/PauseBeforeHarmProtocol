@@ -26,13 +26,15 @@ I build systems that make public power easier to inspect and consequential decis
 
 | Project | What it actually does | Use it | Source / status |
 |---|---|---|---|
-| **The Record** | Preserves the sequence, separates fact from interpretation, follows claims through institutions, and keeps corrections beside the claim. | [Open Today, Weekly, Agencies, IN-6, and the archive](https://therecord.frylock117.chatgpt.site) | [Public repository](https://github.com/PauseBeforeHarmProtocol/the-record) |
+| **The Record** | Preserves the sequence, separates fact from interpretation, follows claims through institutions, and keeps corrections beside the claim. Its IN-6 desk currently focuses on the Shreve–Wirth race and applies the same evidence requests to both candidates. | [Open The Record](https://therecord.frylock117.chatgpt.site) · [Open IN-6](https://therecord.frylock117.chatgpt.site/in6) | [The Record repository](https://github.com/PauseBeforeHarmProtocol/the-record) · [IN-6 repository](https://github.com/PauseBeforeHarmProtocol/the-record-in6) |
 | **Civic QA** | Lets anyone define a civic claim, add attributable evidence, inspect visible standards, expose hard stops and unknowns, build corrective action, and export a challengeable receipt. | [Run a self-service inspection](https://civicqa.frylock117.chatgpt.site/inspect) | Working public method; self-service reports are not official findings |
 | **Pause Before Harm Protocol** | Changes a consequential decision from hidden assumptions and irreversible action into visible evidence, alternatives, safeguards, challenge, and a receipt. | [Run the workbench](https://pausebeforeharm.frylock117.chatgpt.site/workbench) | [Public repository](https://github.com/PauseBeforeHarmProtocol/pbhp) · in active testing with Project Shadow |
 | **The American Repair Manual** | Moves from documented failure to root cause, correction, prevention, ownership, and an effectiveness check. | [Run the Candidate Test or open the repair manual](https://americanrepairmanual.frylock117.chatgpt.site) | [Public repository](https://github.com/PauseBeforeHarmProtocol/the-american-repair-manual) |
 | **Project Shadow** | Instruments AI-assisted decisions with provenance, 28 visible gauges, add-only gates, write-ahead receipts, falsification, TEVV, challenge, rollback, and shutdown conditions. | [Enter the public Site and labs](https://projectshadow.frylock117.chatgpt.site) | **Beta / active testing** · source-distribution boundary under review |
 
-The Sites are the working public experiences. GitHub preserves source, history, documents, tests, and release files where the rights and security boundary permits it.
+The Sites are the working public experiences. GitHub preserves source, history, documents, tests, and release files where the rights and security boundary permits it. They are complementary, versioned surfaces—not assumed to be byte-for-byte identical—and each project must disclose which artifact and evidence state a claim belongs to.
+
+The ecosystem also has a live custom GPT: [The Record Companion AI](https://chatgpt.com/g/g-69d0fd0d49cc819184d7d0494471a3aa-the-record-companion-ai). It can help navigate the legacy Record archive and its methodology. Its responses are an AI-assisted retrieval surface, not a source or an official finding; verify consequential answers against the cited archive entry and underlying source.
 
 ## Why me
 
@@ -153,6 +155,8 @@ Useful contributions include:
 
 Bring evidence. Preserve uncertainty. Do not upload personal, protected, confidential, or operationally sensitive material.
 
-**Contact:** [pausebeforeharmprotocol_pbhp@protonmail.com](mailto:pausebeforeharmprotocol_pbhp@protonmail.com)
+**Feedback:** [Open a public ecosystem issue](https://github.com/PauseBeforeHarmProtocol/pbhp/issues/new) for a reproducible defect, failed test, accessibility problem, source challenge, or bounded proposal. Name the affected project, route or artifact, steps to reproduce, expected result, actual result, and any non-sensitive evidence. PBHP is the public intake for Civic QA and Project Shadow while their repository boundaries are being completed.
+
+**Private contact:** [pausebeforeharmprotocol_pbhp@protonmail.com](mailto:pausebeforeharmprotocol_pbhp@protonmail.com)
 
 <sub>Maintained by Phillip Linstrum. Current work used ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork) in disclosed, project-specific roles. Human review and responsibility remain with Phillip. Corrections are invited.</sub>
